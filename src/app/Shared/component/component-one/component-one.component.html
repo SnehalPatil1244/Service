@@ -1,0 +1,17 @@
+
+
+<div class="card">
+     <div class="card-body">
+        <ul class="list-group">
+            <li class="list-group-item mt-3" *ngFor="let Post of postArr; trackBy : trackbyfun">
+                <strong>{{Post.title}}</strong>
+                <p>{{Post.body}}</p>
+                <div class="d-flex justify-content-between">
+                    <button  mat-mini-fab color="primary"><mat-icon>edit</mat-icon></button>
+                    <button (click)="onRemove(Post.id)" mat-mini-fab color="warn"><mat-icon>delete</mat-icon></button>
+                </div>
+
+            </li>
+        </ul>
+     </div>
+</div>
